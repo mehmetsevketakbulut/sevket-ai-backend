@@ -9,7 +9,7 @@ CORS(app, resources={r"/*": {"origins": "*"}})
 
 # --- AYARLAR ---
 # Google AI Studio'dan aldığın API Key (Aynen kalsın)
-GOOGLE_API_KEY = "BURAYA_AIza_ILE_BASLAYAN_KEYINI_YAZ"
+GOOGLE_API_KEY = "AIzaSyBHhNxNCZzTQCCJJyRPlUyLCjQQ2mpsDx8"
 
 genai.configure(api_key=GOOGLE_API_KEY)
 # GÜNCEL VE HIZLI MODEL
